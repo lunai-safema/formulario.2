@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  padding: 20px;
+  color: #222;
+  background-color: #e7f2ff;
+  background-image:
+    url("https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png"),
+    url("https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png"),
+    url("https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png");
+  background-repeat: no-repeat;
+  background-position: left bottom, center bottom, right bottom;
+  background-size: 140px, 140px, 140px;
+  font-family: Arial, sans-serif;
+}
+
+.pagina {
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+.cabecalho {
+  text-align: center;
+}
+
+form > label,
+legend {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+form > input,
+textarea {
+  width: 100%;
+  padding: 8px;
+}
+
+fieldset {
+  margin-top: 15px;
+  padding: 0;
+  border: 0;
+}
+
+.pokemons {
+  text-align: center;
+}
+
+.pokemon {
+  display: inline-block;
+  margin: 8px;
+}
+
+button {
+  display: block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  color: white;
+  background-color: purple;
+}
